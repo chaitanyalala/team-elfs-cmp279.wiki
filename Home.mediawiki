@@ -1,4 +1,2 @@
 Welcome to the team-elfs-cmp279 wiki!
 
-https://github.com/chaitanyalala/team-elfs-cmp279/blob/master/binary_analysis.wiki| Linux Binary Analysis
-https://github.com/chaitanyalala/team-elfs-cmp279/blob/master/linux_ps_traccing.wiki | Linux Process Tracing 
